@@ -11,3 +11,4 @@ Ferramenta simples para gerar orçamentos em PDF desenvolvida em Python.
 
 1. Clone o repositório
 2. Instale as dependências:
+# projeto-orcamento
